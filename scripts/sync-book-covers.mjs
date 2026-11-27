@@ -103,12 +103,18 @@ async function phaseA() {
   const uploaded = new Set(); // track ISBNs already uploaded this run
   const failures = [];
 
-  const mdFiles = fs.readdirSync(WEEKNOTES_DIR)
-    .filter(f => f.endsWith('.md'))
-    .sort();
+  function findMdFiles(dir) {
+    return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry =>
+      entry.isDirectory()
+        ? findMdFiles(path.join(dir, entry.name))
+        : entry.name.endsWith('.md') ? [path.join(dir, entry.name)] : []
+    ).sort();
+  }
+
+  const mdFiles = findMdFiles(WEEKNOTES_DIR);
 
   for (const filename of mdFiles) {
-    const filePath = path.join(WEEKNOTES_DIR, filename);
+    const filePath = filename;
     let content = fs.readFileSync(filePath, 'utf-8');
 
     const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
@@ -182,7 +188,7 @@ async function phaseA() {
   // Warn about any pipes still in weeknotes (failed or file-not-found)
   const remaining = [];
   for (const filename of mdFiles) {
-    const content = fs.readFileSync(path.join(WEEKNOTES_DIR, filename), 'utf-8');
+    const content = fs.readFileSync(filename, 'utf-8');
     const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
     if (!fmMatch) continue;
     const pipeRe = /["']([^"'|]+)\|([^"']+)["']/g;

@@ -1598,7 +1598,7 @@
     "author": "Robert Poynton",
     "publisher": "Do Books",
     "year": "2024",
-    "coverUrl": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9781914168277.jpg",
     "infoUrl": "http://books.google.fr/books?id=aIGZzQEACAAJ&dq=isbn:9781914168277&hl=&source=gbs_api",
     "lang": "en",
     "fiction": false,
@@ -1634,7 +1634,7 @@
     "author": "Lisa Sokolov",
     "publisher": null,
     "year": "2020",
-    "coverUrl": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9781945411380.jpg",
     "infoUrl": "http://books.google.fr/books?id=l6F2zQEACAAJ&dq=isbn:9781945411380&hl=&source=gbs_api",
     "lang": "en",
     "fiction": null,
@@ -1670,7 +1670,7 @@
     "author": "福嶋亮大",
     "publisher": null,
     "year": "2022",
-    "coverUrl": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784065284018.jpg",
     "infoUrl": "http://books.google.fr/books?id=ZioozwEACAAJ&dq=isbn:9784065284018&hl=&source=gbs_api",
     "lang": "ja",
     "fiction": false,
@@ -1696,5 +1696,45 @@
     "fiction": false,
     "publisherUrl": "https://whereresearchbegins.com/the-book/",
     "cachedAt": "2026-11-23T15:28:52.221Z"
+  },
+  "9781036933074": {
+    "notFound": true,
+    "cachedAt": "2026-11-23T22:17:51.293Z"
+  },
+  "9780807014295": {
+    "title": "Man's Search for Meaning",
+    "author": "Viktor Emil Frankl",
+    "publisher": null,
+    "year": "2006",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9780807014295.jpg",
+    "infoUrl": "http://books.google.fr/books?id=kDOlPwAACAAJ&dq=isbn:9780807014295&hl=&source=gbs_api",
+    "lang": null,
+    "fiction": null,
+    "publisherUrl": null,
+    "cachedAt": "2026-11-26T19:32:45.329Z"
+  },
+  "9780684844046": {
+    "title": "Competitive Intelligence",
+    "author": "Larry Kahaner",
+    "publisher": "Simon and Schuster",
+    "year": "1997",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9780684844046.jpg",
+    "infoUrl": "http://books.google.fr/books?id=K3QfGoGSzmoC&dq=isbn:9780684844046&hl=&source=gbs_api",
+    "lang": null,
+    "fiction": null,
+    "publisherUrl": null,
+    "cachedAt": "2026-11-26T19:32:45.656Z"
+  },
+  "9784887063419": {
+    "title": "小さな風景からの学び",
+    "author": "乾久美子",
+    "publisher": null,
+    "year": "2014",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784887063419.jpg",
+    "infoUrl": "http://books.google.fr/books?id=9uk0oAEACAAJ&dq=isbn:9784887063419&hl=&source=gbs_api",
+    "lang": null,
+    "fiction": null,
+    "publisherUrl": null,
+    "cachedAt": "2026-11-26T19:32:46.209Z"
   }
 }
