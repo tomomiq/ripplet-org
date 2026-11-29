@@ -1697,10 +1697,6 @@
     "publisherUrl": "https://whereresearchbegins.com/the-book/",
     "cachedAt": "2026-11-23T15:28:52.221Z"
   },
-  "9781036933074": {
-    "notFound": true,
-    "cachedAt": "2026-11-23T22:17:51.293Z"
-  },
   "9780807014295": {
     "title": "Man's Search for Meaning",
     "author": "Viktor Emil Frankl",
@@ -1708,9 +1704,9 @@
     "year": "2006",
     "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9780807014295.jpg",
     "infoUrl": "http://books.google.fr/books?id=kDOlPwAACAAJ&dq=isbn:9780807014295&hl=&source=gbs_api",
-    "lang": null,
-    "fiction": null,
-    "publisherUrl": null,
+    "lang": "en",
+    "fiction": false,
+    "publisherUrl": "https://www.penguin.co.uk/books/347571/mans-search-for-meaning-by-frankl-viktor-e/9781846049361",
     "cachedAt": "2026-11-26T19:32:45.329Z"
   },
   "9780684844046": {
@@ -1720,21 +1716,57 @@
     "year": "1997",
     "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9780684844046.jpg",
     "infoUrl": "http://books.google.fr/books?id=K3QfGoGSzmoC&dq=isbn:9780684844046&hl=&source=gbs_api",
-    "lang": null,
-    "fiction": null,
-    "publisherUrl": null,
+    "lang": "en",
+    "fiction": false,
+    "publisherUrl": "https://www.simonandschuster.com/books/Competitive-Intelligence/Larry-Kahaner/9780684844046",
     "cachedAt": "2026-11-26T19:32:45.656Z"
   },
   "9784887063419": {
     "title": "小さな風景からの学び",
     "author": "乾久美子",
-    "publisher": null,
+    "publisher": "彰国者",
     "year": "2014",
     "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784887063419.jpg",
     "infoUrl": "http://books.google.fr/books?id=9uk0oAEACAAJ&dq=isbn:9784887063419&hl=&source=gbs_api",
-    "lang": null,
-    "fiction": null,
-    "publisherUrl": null,
+    "lang": "ja",
+    "fiction": false,
+    "publisherUrl": "https://www.inuiuni.com/publications",
     "cachedAt": "2026-11-26T19:32:46.209Z"
+  },
+  "9780881632491": {
+    "title": "Organizational Consulting",
+    "author": "Edwin C. Nevis",
+    "publisher": "Taylor & Francis Limited",
+    "year": "2001",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9780881632491.png",
+    "infoUrl": "http://books.google.fr/books?id=xvvtPAAACAAJ&dq=isbn:9780881632491&hl=&source=gbs_api",
+    "lang": "en",
+    "fiction": false,
+    "publisherUrl": "https://www.routledge.com/Organizational-Consulting-A-Gestalt-Approach/Nevis/p/book/9780881632491",
+    "cachedAt": "2026-11-28T17:47:39.544Z"
+  },
+  "9780999368114": {
+    "title": "Your Body is Your Brain",
+    "author": "Amanda Blake",
+    "publisher": null,
+    "year": "2018",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9780999368114.jpg",
+    "infoUrl": "http://books.google.fr/books?id=0Wv6tAEACAAJ&dq=isbn:9780999368114&hl=&source=gbs_api",
+    "lang": "en",
+    "fiction": false,
+    "publisherUrl": null,
+    "cachedAt": "2026-11-28T17:49:43.790Z"
+  },
+  "9780375718885": {
+    "title": "The Shape of a Pocket",
+    "author": "John Berger",
+    "publisher": "Vintage",
+    "year": "2003",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9780375718885.jpg",
+    "infoUrl": "http://books.google.fr/books?id=YIruAAAAMAAJ&dq=isbn:9780375718885&hl=&source=gbs_api",
+    "lang": "en",
+    "fiction": false,
+    "publisherUrl": null,
+    "cachedAt": "2026-11-28T17:54:03.239Z"
   }
 }
