@@ -1768,5 +1768,65 @@
     "fiction": false,
     "publisherUrl": null,
     "cachedAt": "2026-11-28T17:54:03.239Z"
+  },
+  "9781561483907": {
+    "title": "Little Book of Conflict Transformation",
+    "author": "John Lederach",
+    "publisher": "Good Books",
+    "year": "2003",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9781561483907.jpg",
+    "infoUrl": "http://books.google.fr/books?id=0wsPAAAACAAJ&dq=isbn:9781561483907&hl=&source=gbs_api",
+    "lang": "en",
+    "fiction": false,
+    "publisherUrl": null,
+    "cachedAt": "2026-11-30T21:27:25.357Z"
+  },
+  "9781887078009": {
+    "title": "Sitting in the Fire",
+    "author": "Arnold Mindell",
+    "publisher": null,
+    "year": "1995",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9781887078009.jpg",
+    "infoUrl": "http://books.google.fr/books?id=hnAtAQAAIAAJ&dq=isbn:9781887078009&hl=&source=gbs_api",
+    "lang": "en",
+    "fiction": false,
+    "publisherUrl": null,
+    "cachedAt": "2026-11-30T21:27:27.957Z"
+  },
+  "9782759606450": {
+    "title": "Hugo et l'architecture",
+    "author": "Alexandrine Achille",
+    "publisher": "Paris Musées",
+    "year": "2026",
+    "coverUrl": null,
+    "infoUrl": "http://books.google.fr/books?id=T_st0gEACAAJ&dq=isbn:9782759606450&hl=&source=gbs_api",
+    "lang": "fr",
+    "fiction": false,
+    "publisherUrl": null,
+    "cachedAt": "2026-12-05T20:42:21.440Z"
+  },
+  "9780593733769": {
+    "title": "I, Medusa",
+    "author": "Ayana Gray",
+    "publisher": "Random House",
+    "year": "2025",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9780593733769.jpg",
+    "infoUrl": "http://books.google.fr/books?id=nedMEQAAQBAJ&dq=isbn:9780593733769&hl=&source=gbs_api",
+    "lang": "en",
+    "fiction": true,
+    "publisherUrl": null,
+    "cachedAt": "2026-12-05T20:42:21.847Z"
+  },
+  "9798892426374": {
+    "title": "Fruit Fly",
+    "author": "Josh Silver",
+    "publisher": "Crooked Lane Books",
+    "year": "2026",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9798892426374.jpg",
+    "infoUrl": "http://books.google.fr/books?id=KCLLEQAAQBAJ&dq=isbn:9798892426374&hl=&source=gbs_api",
+    "lang": null,
+    "fiction": null,
+    "publisherUrl": null,
+    "cachedAt": "2026-12-06T15:39:36.507Z"
   }
 }
