@@ -1824,9 +1824,33 @@
     "year": "2026",
     "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9798892426374.jpg",
     "infoUrl": "http://books.google.fr/books?id=KCLLEQAAQBAJ&dq=isbn:9798892426374&hl=&source=gbs_api",
+    "lang": "en",
+    "fiction": true,
+    "publisherUrl": "https://www.penguinrandomhouse.com/books/826827/fruit-fly-by-josh-silver/paperback/",
+    "cachedAt": "2026-12-06T15:39:36.507Z"
+  },
+  "9784478124307": {
+    "title": "日本一本を売る書店員が教える本を死ぬほど面白がるコツ",
+    "author": "飯田光平",
+    "publisher": "ダイヤモンド社",
+    "year": "2026",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784478124307.jpg",
+    "infoUrl": "http://books.google.co.jp/books?id=362R0gEACAAJ&dq=isbn:9784478124307&hl=&source=gbs_api",
     "lang": null,
     "fiction": null,
     "publisherUrl": null,
-    "cachedAt": "2026-12-06T15:39:36.507Z"
+    "cachedAt": "2026-12-20T08:22:16.344Z"
+  },
+  "9784121508805": {
+    "title": "言葉にならない感動を科学する",
+    "author": "大黒達也",
+    "publisher": "中央公論新社",
+    "year": "2026",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784121508805.jpg",
+    "infoUrl": "http://books.google.co.jp/books?id=QVtX0gEACAAJ&dq=isbn:9784121508805&hl=&source=gbs_api",
+    "lang": "ja",
+    "fiction": false,
+    "publisherUrl": null,
+    "cachedAt": "2026-12-20T09:24:35.503Z"
   }
 }
