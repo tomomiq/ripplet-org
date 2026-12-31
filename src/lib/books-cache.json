@@ -1852,5 +1852,84 @@
     "fiction": false,
     "publisherUrl": null,
     "cachedAt": "2026-12-20T09:24:35.503Z"
+  },
+  "B07NHT2N6C": {
+    "isbn": "B07NHT2N6C",
+    "title": "鹿の王 1",
+    "author": "上橋菜穂子",
+    "publisher": "角川文庫",
+    "year": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/B07NHT2N6C.jpg",
+    "infoUrl": "https://www.amazon.co.jp/dp/B07NHT2N6C",
+    "lang": "ja",
+    "fiction": true,
+    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
+    "cachedAt": "2026-12-31T00:03:25.132Z"
+  },
+  "B08DF9PK2N": {
+    "isbn": "B08DF9PK2N",
+    "title": "鹿の王 2",
+    "author": "上橋菜穂子",
+    "publisher": "角川文庫",
+    "year": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/B08DF9PK2N.jpg",
+    "infoUrl": "https://www.amazon.co.jp/dp/B08DF9PK2N",
+    "lang": "ja",
+    "fiction": true,
+    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
+    "cachedAt": "2026-12-31T00:03:25.293Z"
+  },
+  "9784041071182": {
+    "title": "鹿の王 水底の橋",
+    "author": "上橋菜穂子",
+    "publisher": "角川文庫",
+    "year": "2019",
+    "coverUrl": "https://books.google.com/books/content?id=ouvnDwAAQBAJ&printsec=frontcover&img=1&zoom=0&edge=curl&source=gbs_api",
+    "infoUrl": "http://books.google.co.jp/books?id=_SkYxQEACAAJ&dq=isbn:9784041071182&hl=&source=gbs_api",
+    "lang": "ja",
+    "fiction": true,
+    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
+    "cachedAt": "2026-12-31T00:03:37.229Z"
+  },
+  "9784046318350": {
+    "title": "鹿の王 3",
+    "author": "上橋菜穂子",
+    "publisher": "角川文庫",
+    "year": "2020",
+    "coverUrl": "https://images-na.ssl-images-amazon.com/images/P/B087JNRWGT.01.LZZZZZZZ.jpg",
+    "infoUrl": "http://books.google.co.jp/books?id=ztWrzQEACAAJ&dq=isbn:9784046318350&hl=&source=gbs_api",
+    "lang": "ja",
+    "fiction": true,
+    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
+    "cachedAt": "2026-12-31T00:03:33.704Z"
+  },
+  "9784041054895": {
+    "title": "鹿の王 1",
+    "author": "上橋菜穂子",
+    "publisher": "角川文庫",
+    "year": "2017",
+    "coverUrl": "https://books.google.com/books/content?id=ouvnDwAAQBAJ&printsec=frontcover&img=1&zoom=0&edge=curl&source=gbs_api",
+    "infoUrl": "http://books.google.co.jp/books?id=ptbOtAEACAAJ&dq=isbn:9784041054895&hl=&source=gbs_api",
+    "lang": "ja",
+    "fiction": true,
+    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
+    "cachedAt": "2026-12-31T00:03:38.515Z"
+  },
+  "B072N73P1L": {
+    "notFound": true,
+    "cachedAt": "2026-12-31T00:22:58.958Z"
+  },
+  "B0GR48KGJ2": {
+    "isbn": "B0GR48KGJ2",
+    "title": "八ヶ岳挽歌",
+    "author": "山口耀久",
+    "publisher": "山と溪谷社",
+    "year": 2026,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/B0GR48KGJ2.jpg",
+    "infoUrl": "https://www.amazon.co.jp/dp/B0GR48KGJ2",
+    "lang": "ja",
+    "fiction": false,
+    "publisherUrl": "https://www.yamakei.co.jp/products/2825050220.html",
+    "cachedAt": "2026-12-31T00:24:50.239Z"
   }
 }
