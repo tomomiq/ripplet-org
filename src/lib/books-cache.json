@@ -1798,7 +1798,7 @@
     "author": "Alexandrine Achille",
     "publisher": "Paris Musées",
     "year": "2026",
-    "coverUrl": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9782759606450.jpg",
     "infoUrl": "http://books.google.fr/books?id=T_st0gEACAAJ&dq=isbn:9782759606450&hl=&source=gbs_api",
     "lang": "fr",
     "fiction": false,
@@ -1896,7 +1896,7 @@
     "author": "上橋菜穂子",
     "publisher": "角川文庫",
     "year": "2020",
-    "coverUrl": "https://images-na.ssl-images-amazon.com/images/P/B087JNRWGT.01.LZZZZZZZ.jpg",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784046318350.jpg",
     "infoUrl": "http://books.google.co.jp/books?id=ztWrzQEACAAJ&dq=isbn:9784046318350&hl=&source=gbs_api",
     "lang": "ja",
     "fiction": true,
@@ -1908,7 +1908,7 @@
     "author": "上橋菜穂子",
     "publisher": "角川文庫",
     "year": "2017",
-    "coverUrl": "https://books.google.com/books/content?id=ouvnDwAAQBAJ&printsec=frontcover&img=1&zoom=0&edge=curl&source=gbs_api",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784041054895.jpg",
     "infoUrl": "http://books.google.co.jp/books?id=ptbOtAEACAAJ&dq=isbn:9784041054895&hl=&source=gbs_api",
     "lang": "ja",
     "fiction": true,
@@ -1931,5 +1931,23 @@
     "fiction": false,
     "publisherUrl": "https://www.yamakei.co.jp/products/2825050220.html",
     "cachedAt": "2026-12-31T00:24:50.239Z"
+  },
+  "978B07NHT2N6NaN": {
+    "title": null,
+    "author": null,
+    "publisher": null,
+    "year": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/978B07NHT2N6NaN.jpg",
+    "infoUrl": null,
+    "cachedAt": "2026-12-31T00:54:48.887Z"
+  },
+  "978B08DF9PK2NaN": {
+    "title": null,
+    "author": null,
+    "publisher": null,
+    "year": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/978B08DF9PK2NaN.jpg",
+    "infoUrl": null,
+    "cachedAt": "2026-12-31T00:54:49.813Z"
   }
 }
