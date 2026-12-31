@@ -688,7 +688,7 @@
     "author": "Robin Wall Kimmerer",
     "publisher": "Simon and Schuster",
     "year": "2024",
-    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9781668072240.png",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9781668072240.jpg",
     "infoUrl": "http://books.google.fr/books?id=KKgrEQAAQBAJ&dq=isbn:9781668072240&hl=&source=gbs_api",
     "cachedAt": "2026-04-11T19:54:55.860Z",
     "publisherUrl": "https://www.simonandschuster.com/books/The-Serviceberry/Robin-Wall-Kimmerer/9781668072240",
@@ -765,18 +765,6 @@
     "cachedAt": "2026-05-16T23:51:34.396Z",
     "publisherUrl": "https://www.penguinrandomhouse.com/books/743134/the-let-them-theory-by-mel-robbins/",
     "lang": "en",
-    "fiction": false
-  },
-  "9784478123767": {
-    "title": "鍛えるよりも「使い方」 体力がすべて",
-    "author": "有好信博",
-    "publisher": "ダイアモンド社",
-    "year": "2026",
-    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784478123767.jpg",
-    "infoUrl": "http://books.google.co.jp/books?id=Gvzd0QEACAAJ&dq=isbn:9784478123767&hl=&source=gbs_api",
-    "cachedAt": "2026-05-16T23:51:37.645Z",
-    "publisherUrl": "https://www.diamond.co.jp/book/9784478123768.html",
-    "lang": "ja",
     "fiction": false
   },
   "9784478123867": {
@@ -1315,7 +1303,7 @@
     "cachedAt": "2026-08-28T18:47:55.219Z",
     "publisherUrl": null,
     "lang": "en",
-    "fiction": true
+    "fiction": false
   },
   "9781250396341": {
     "title": "Lady Tremaine",
@@ -1411,7 +1399,7 @@
     "cachedAt": "2026-10-11T21:10:48.689Z",
     "publisherUrl": null,
     "lang": "en",
-    "fiction": true
+    "fiction": false
   },
   "9784006023683": {
     "title": "自分の感受性くらい",
@@ -1423,7 +1411,7 @@
     "cachedAt": "2026-10-11T21:14:11.412Z",
     "publisherUrl": "https://www.iwanami.co.jp/book/b10132808.html",
     "lang": "ja",
-    "fiction": true
+    "fiction": false
   },
   "9781668236512": {
     "title": "Theo of Golden",
