@@ -41,7 +41,7 @@ function isAsin(s) {
 function normalizeIsbn(raw) {
   const clean = raw.replace(/[\s-]/g, '');
   if (clean.length === 13) return clean;
-  if (clean.length === 10) {
+  if (/^\d{9}[\dX]$/i.test(clean)) {
     const nine = '978' + clean.slice(0, 9);
     let sum = 0;
     for (let i = 0; i < 12; i++) sum += parseInt(nine[i]) * (i % 2 === 0 ? 1 : 3);

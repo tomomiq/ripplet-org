@@ -1853,43 +1853,17 @@
     "publisherUrl": null,
     "cachedAt": "2026-12-20T09:24:35.503Z"
   },
-  "B07NHT2N6C": {
-    "isbn": "B07NHT2N6C",
+  "9784041054895": {
     "title": "鹿の王 1",
     "author": "上橋菜穂子",
     "publisher": "角川文庫",
-    "year": null,
-    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/B07NHT2N6C.jpg",
-    "infoUrl": "https://www.amazon.co.jp/dp/B07NHT2N6C",
+    "year": "2017",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784041054895.jpg",
+    "infoUrl": "http://books.google.co.jp/books?id=ptbOtAEACAAJ&dq=isbn:9784041054895&hl=&source=gbs_api",
     "lang": "ja",
     "fiction": true,
     "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
-    "cachedAt": "2026-12-31T00:03:25.132Z"
-  },
-  "B08DF9PK2N": {
-    "isbn": "B08DF9PK2N",
-    "title": "鹿の王 2",
-    "author": "上橋菜穂子",
-    "publisher": "角川文庫",
-    "year": null,
-    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/B08DF9PK2N.jpg",
-    "infoUrl": "https://www.amazon.co.jp/dp/B08DF9PK2N",
-    "lang": "ja",
-    "fiction": true,
-    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
-    "cachedAt": "2026-12-31T00:03:25.293Z"
-  },
-  "9784041071182": {
-    "title": "鹿の王 水底の橋",
-    "author": "上橋菜穂子",
-    "publisher": "角川文庫",
-    "year": "2019",
-    "coverUrl": "https://books.google.com/books/content?id=ouvnDwAAQBAJ&printsec=frontcover&img=1&zoom=0&edge=curl&source=gbs_api",
-    "infoUrl": "http://books.google.co.jp/books?id=_SkYxQEACAAJ&dq=isbn:9784041071182&hl=&source=gbs_api",
-    "lang": "ja",
-    "fiction": true,
-    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
-    "cachedAt": "2026-12-31T00:03:37.229Z"
+    "cachedAt": "2026-12-31T00:03:38.515Z"
   },
   "9784046318350": {
     "title": "鹿の王 3",
@@ -1903,21 +1877,43 @@
     "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
     "cachedAt": "2026-12-31T00:03:33.704Z"
   },
-  "9784041054895": {
-    "title": "鹿の王 1",
+  "B08DF9PK2N": {
+    "isbn": "B08DF9PK2N",
+    "title": "鹿の王 4",
     "author": "上橋菜穂子",
     "publisher": "角川文庫",
-    "year": "2017",
-    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784041054895.jpg",
-    "infoUrl": "http://books.google.co.jp/books?id=ptbOtAEACAAJ&dq=isbn:9784041054895&hl=&source=gbs_api",
+    "year": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/B08DF9PK2N.jpg",
+    "infoUrl": "https://www.amazon.co.jp/dp/B08DF9PK2N",
     "lang": "ja",
     "fiction": true,
     "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
-    "cachedAt": "2026-12-31T00:03:38.515Z"
+    "cachedAt": "2026-12-31T00:03:25.293Z"
   },
-  "B072N73P1L": {
-    "notFound": true,
-    "cachedAt": "2026-12-31T00:22:58.958Z"
+  "B07NHT2N6C": {
+    "isbn": "B07NHT2N6C",
+    "title": "鹿の王 2",
+    "author": "上橋菜穂子",
+    "publisher": "角川文庫",
+    "year": null,
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/B07NHT2N6C.jpg",
+    "infoUrl": "https://www.amazon.co.jp/dp/B07NHT2N6C",
+    "lang": "ja",
+    "fiction": true,
+    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
+    "cachedAt": "2026-12-31T00:03:25.132Z"
+  },
+  "9784041071182": {
+    "title": "鹿の王 水底の橋",
+    "author": "上橋菜穂子",
+    "publisher": "角川文庫",
+    "year": "2019",
+    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/9784041071182.jpg",
+    "infoUrl": "http://books.google.co.jp/books?id=_SkYxQEACAAJ&dq=isbn:9784041071182&hl=&source=gbs_api",
+    "lang": "ja",
+    "fiction": true,
+    "publisherUrl": "https://uehashi.com/book/monogatari/#obi38",
+    "cachedAt": "2026-12-31T00:03:37.229Z"
   },
   "B0GR48KGJ2": {
     "isbn": "B0GR48KGJ2",
@@ -1931,23 +1927,5 @@
     "fiction": false,
     "publisherUrl": "https://www.yamakei.co.jp/products/2825050220.html",
     "cachedAt": "2026-12-31T00:24:50.239Z"
-  },
-  "978B07NHT2N6NaN": {
-    "title": null,
-    "author": null,
-    "publisher": null,
-    "year": null,
-    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/978B07NHT2N6NaN.jpg",
-    "infoUrl": null,
-    "cachedAt": "2026-12-31T00:54:48.887Z"
-  },
-  "978B08DF9PK2NaN": {
-    "title": null,
-    "author": null,
-    "publisher": null,
-    "year": null,
-    "coverUrl": "https://uejdr3bov8u0yuxy.public.blob.vercel-storage.com/book-covers/978B08DF9PK2NaN.jpg",
-    "infoUrl": null,
-    "cachedAt": "2026-12-31T00:54:49.813Z"
   }
 }

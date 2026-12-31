@@ -94,6 +94,7 @@ async function uploadCoverToBlob(isbn: string, coverUrl: string): Promise<string
     const { url } = await put(`book-covers/${isbn}.${ext}`, await res.arrayBuffer(), {
       access: 'public',
       addRandomSuffix: false,
+      allowOverwrite: true,
       token,
     });
     console.log(`[books] Uploaded cover to Blob: ${isbn}`);
